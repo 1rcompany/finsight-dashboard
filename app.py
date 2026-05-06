@@ -71,6 +71,7 @@ last_refresh_display = pd.to_datetime(last_refresh).strftime("%Y-%m-%d %H:%M UTC
 
 st.title("FinSight Market Risk Dashboard")
 st.caption(f"Cross-asset prices, volatility, macro signals, and risk regime. Last refresh: {last_refresh_display}")
+st.caption(f"Visualization and Modern Data Science, 2026 Spring Final Report, B12703027 An-Heng (Anson) Chen")
 
 top_left, top_right = st.columns([0.78, 0.22])
 with top_left:
